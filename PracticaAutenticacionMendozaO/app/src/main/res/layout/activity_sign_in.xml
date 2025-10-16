@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".SignInActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tituloregistrate"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="100dp"
+        android:textColor="@color/blue"
+        android:textSize="50sp"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:textStyle="bold"/>
+
+
+    <EditText
+        android:id="@+id/etrEmail"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:hint="@string/correo"
+        android:text=""
+        android:fontFamily="sans-serif-condensed"
+        android:textColor="@color/gray"
+        android:textSize="22sp"/>
+
+    <EditText
+        android:id="@+id/etrPassword"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:hint="@string/contraseña"
+        android:text=""
+        android:fontFamily="sans-serif-condensed"
+        android:textColor="@color/gray"
+        android:textSize="22sp"/>
+    <EditText
+        android:id="@+id/etrConfirmPassword"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:hint="@string/confirm_contraseña"
+        android:text=""
+        android:fontFamily="sans-serif-condensed"
+        android:textColor="@color/gray"
+        android:textSize="22sp"/>
+
+    <TextView
+        android:id="@+id/tvrError"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/rojo"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-condensed-medium"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="15dp"
+        android:layout_marginTop="40dp"
+        android:textSize="22sp"
+        android:text="@string/btnRegistrar"
+        android:textColor="@color/white"
+        android:textAllCaps="false"
+        android:fontFamily="sans-serif-condensed"
+        android:background="@drawable/rounded_button"/>
+
+</LinearLayout>

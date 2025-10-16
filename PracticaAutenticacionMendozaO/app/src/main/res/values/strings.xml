@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PracticaAutenticacionMendozaO</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="confirm_contraseña">Confirmar contraseña</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="btnEntrar">Entrar</string>
+    <string name="btnRegistrar">Registrar</string>
+    <string name="tituloregistrate">¡Regístrate!</string>
+    <string name="btnlogout">Cerrar sesión</string>
+</resources>
